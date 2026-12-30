@@ -1,10 +1,29 @@
 {
   "publisher": "Tebiz Group",
   "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
   "repo": "tebiz-rynok-alyuminievykh-radiatorov",
+  "slug": "tebiz-rynok-alyuminievykh-radiatorov",
   "hub": "Обогревательной техники",
   "title": "Анализ рынка алюминиевых радиаторов в России",
   "url": "https://tebiz.ru/mi/rynok-alyuminievykh-radiatorov-v-rossii",
-  "version": "2026.1",
-  "generated_at": "2026-12-28T15:22:46+00:00"
+  "description": "",
+  "version": "2026.2",
+  "generated_at": "2026-12-30T09:00:15+00:00",
+  "market": {
+    "growth_tag": "Волатильный",
+    "import_trend": false,
+    "forecast_tag": "Стабильный прогноз",
+    "sector": "Металлы и материалы",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": []
+  }
 }
